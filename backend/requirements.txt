@@ -1,0 +1,65 @@
+# =============================================================================
+# NovaCart Intelligence — pinned production dependencies (Python 3.12)
+#
+# Install CPU-only torch first so sentence-transformers does not drag in the
+# CUDA wheels:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.5.1
+#   pip install -r requirements.txt
+# =============================================================================
+
+# --- Web framework -----------------------------------------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+starlette==0.41.3
+python-multipart==0.0.20
+
+# --- Configuration and serialization ----------------------------------------
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+orjson==3.10.13
+PyYAML==6.0.2
+
+# --- Authentication ----------------------------------------------------------
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# --- LangChain / Gemini ------------------------------------------------------
+langchain==0.3.14
+langchain-core==0.3.29
+langchain-community==0.3.14
+langchain-text-splitters==0.3.5
+langchain-google-genai==2.0.8
+google-generativeai==0.8.3
+google-api-core==2.24.0
+
+# --- Vector store ------------------------------------------------------------
+chromadb==0.5.23
+
+# --- Embeddings --------------------------------------------------------------
+sentence-transformers==3.3.1
+transformers==4.47.1
+huggingface-hub==0.27.0
+tokenizers==0.21.0
+numpy==1.26.4
+scikit-learn==1.6.0
+scipy==1.14.1
+
+# --- Document parsing --------------------------------------------------------
+pypdf==5.1.0
+python-dateutil==2.9.0.post0
+chardet==5.2.0
+
+# --- HTTP / observability ----------------------------------------------------
+httpx==0.28.1
+tenacity==9.0.0
+structlog==24.4.0
+
+# --- Test suite --------------------------------------------------------------
+pytest==8.3.4
+pytest-asyncio==0.25.2
+pytest-cov==6.0.0
+anyio==4.7.0
+
+email-validator>=2.0.0
